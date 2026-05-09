@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>150K Reasons — JVL Classicware Giveaway Entry 🍳</title>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --steel: #8A8A8A;
+  --steel-light: #B8B8B8;
+  --steel-shine: #D8D8D8;
+  --red-jvl: #C02020;
+  --red-dark: #8B1515;
+  --red-glow: #E83030;
+  --charcoal: #1A1A1A;
+  --onyx: #222222;
+  --slate: #333333;
+  --grey: #777777;
+  --pearl: #D0D0D0;
+  --white: #F5F5F5;
+  --gold: #C9A04C;
+  --warm: #E8CBA0;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--charcoal);
+  color: var(--white);
+  overflow-x: hidden;
+  font-size: 16px;
+}
+
+/* ── IG Bar ── */
+.ig-bar {
+  background: var(--red-jvl);
+  text-align: center;
+  padding: .55rem 1rem;
+  font-size: .7rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.ig-bar a { color: #fff; text-decoration: none; }
+
+/* ── Hero ── */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3.5rem 1.5rem;
+  background:
+    radial-gradient(ellipse at 50% 85%, rgba(192,32,32,0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 20%, rgba(201,160,76,0.04) 0%, transparent 40%),
+    linear-gradient(180deg, #0E0E0E 0%, var(--charcoal) 50%, var(--onyx) 100%);
+  z-index: 1;
+}
+
+.hero-milestone {
+  display: inline-block;
+  background: rgba(192,32,32,0.1);
+  border: 1px solid rgba(192,32,32,0.2);
+  border-radius: 4px;
+  padding: .4rem 1.4rem;
+  margin-bottom: 1rem;
+  animation: fadeIn .6s ease .2s both;
+}
+.hero-milestone span {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--red-glow);
+  letter-spacing: 1px;
+}
+
+.hero-brand {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--steel-light);
+  margin-bottom: .3rem;
+  animation: fadeIn .6s ease .25s both;
+}
+
+.hero h1 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-weight: 700;
+  line-height: .95;
+  text-transform: uppercase;
+  margin-bottom: .5rem;
+  animation: fadeUp .7s ease .4s both;
+}
+.hero h1 .red { color: var(--red-jvl); }
+.hero h1 .steel { color: var(--steel-light); }
+
+.hero-sub {
+  font-size: 1rem;
+  color: var(--grey);
+  max-width: 460px;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  animation: fadeUp .7s ease .55s both;
+}
+
+/* ── Prizes Row ── */
+.prizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem;
+  justify-content: center;
+  max-width: 550px;
+  margin-bottom: 2.5rem;
+  animation: fadeUp .7s ease .65s both;
+}
+.prize-tag {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 6px;
+  padding: .5rem 1rem;
+  font-size: .78rem;
+  color: var(--pearl);
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+}
+.prize-tag .emoji { font-size: 1.1rem; }
+
+@keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+@keyframes fadeUp { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+
+/* ── Letter Card ── */
+.letter-card {
+  position: relative;
+  background: var(--onyx);
+  border: 1px solid rgba(192,32,32,0.12);
+  border-radius: 8px;
+  padding: 2.5rem 2rem 2rem;
+  max-width: 500px;
+  width: 100%;
+  text-align: left;
+  animation: cardPop .7s ease .8s both;
+}
+@keyframes cardPop {
+  from { opacity:0; transform:scale(.95) translateY(16px); }
+  to { opacity:1; transform:scale(1) translateY(0); }
+}
+
+.letter-tag {
+  position: absolute;
+  top: -11px;
+  left: 24px;
+  background: var(--red-jvl);
+  color: #fff;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: .25rem 1rem;
+  border-radius: 2px;
+}
+
+.letter-body {
+  font-family: 'Caveat', cursive;
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: var(--pearl);
+  margin-bottom: 1rem;
+}
+.letter-body .hl { color: var(--red-glow); font-weight: 600; }
+.letter-body .gold { color: var(--gold); font-weight: 600; }
+.letter-body .steel-hl { color: var(--steel-shine); font-weight: 600; }
+
+.letter-sign {
+  text-align: right;
+  font-family: 'Caveat', cursive;
+  font-size: 1.1rem;
+  color: var(--red-jvl);
+}
+
+.letter-footer {
+  margin-top: 1rem;
+  padding-top: .8rem;
+  border-top: 1px solid rgba(192,32,32,0.08);
+  font-size: .75rem;
+  color: var(--slate);
+  text-align: center;
+}
+
+/* ── Sections ── */
+.section {
+  position: relative;
+  padding: 5rem 1.5rem;
+  z-index: 1;
+}
+.section-tag {
+  display: inline-block;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--red-jvl);
+  margin-bottom: .5rem;
+}
+.section h2 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: clamp(1.8rem, 5.5vw, 2.6rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--white);
+  margin-bottom: .5rem;
+}
+.section-desc {
+  font-size: .95rem;
+  color: var(--grey);
+  max-width: 460px;
+  line-height: 1.7;
+  margin-bottom: 2.2rem;
+}
+
+/* ── Kitchen Stories ── */
+.stories-section {
+  background: var(--onyx);
+  text-align: center;
+}
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2rem;
+  max-width: 780px;
+  margin: 0 auto;
+}
+.s-card {
+  background: var(--charcoal);
+  border: 1px solid rgba(192,32,32,0.05);
+  border-radius: 8px;
+  padding: 1.8rem 1.5rem;
+  text-align: left;
+  transition: all .35s ease;
+  position: relative;
+  overflow: hidden;
+}
+.s-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 3px; height: 100%;
+  background: var(--red-jvl);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform .3s ease;
+}
+.s-card:hover::before { transform: scaleY(1); }
+.s-card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(0,0,0,0.3); }
+
+.s-emoji { font-size: 1.8rem; margin-bottom: .5rem; display: block; }
+.s-title {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--white);
+  margin-bottom: .3rem;
+}
+.s-text {
+  font-size: .88rem;
+  color: var(--steel);
+  line-height: 1.65;
+}
+
+/* ── Why I Want Each Prize ── */
+.wishlist-section { text-align: center; }
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+  max-width: 750px;
+  margin: 0 auto;
+}
+.wish-card {
+  background: var(--onyx);
+  border: 1px solid rgba(192,32,32,0.06);
+  border-radius: 8px;
+  padding: 1.6rem 1.3rem;
+  text-align: center;
+  transition: all .3s ease;
+}
+.wish-card:hover { border-color: rgba(192,32,32,0.2); transform: translateY(-2px); }
+.wish-emoji { font-size: 1.8rem; margin-bottom: .5rem; display: block; }
+.wish-card h3 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: .9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--white);
+  margin-bottom: .25rem;
+}
+.wish-card p { font-size: .82rem; color: var(--grey); line-height: 1.6; }
+.wish-want {
+  display: inline-block;
+  margin-top: .5rem;
+  font-family: 'Caveat', cursive;
+  font-size: .9rem;
+  color: var(--red-glow);
+}
+
+/* ── Comment ── */
+.comment-section {
+  background: var(--onyx);
+  text-align: center;
+}
+.comment-box {
+  background: var(--charcoal);
+  border: 1px solid rgba(192,32,32,0.08);
+  border-radius: 8px;
+  padding: 2rem 1.8rem;
+  max-width: 540px;
+  margin: 0 auto;
+  text-align: left;
+}
+.c-user {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  margin-bottom: 1.2rem;
+}
+.c-avatar {
+  width: 34px; height: 34px;
+  background: var(--red-jvl);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: .65rem; color: #fff; font-weight: 700;
+}
+.c-handle { font-size: .88rem; font-weight: 700; color: var(--white); }
+.c-text {
+  font-size: .95rem;
+  color: var(--pearl);
+  line-height: 1.85;
+  margin-bottom: .8rem;
+}
+.c-text .tag { color: var(--red-glow); font-weight: 600; }
+.c-hashtags {
+  font-size: .75rem;
+  color: var(--red-jvl);
+  font-weight: 600;
+  line-height: 1.8;
+  opacity: .6;
+}
+
+/* ── CTA ── */
+.cta {
+  text-align: center;
+  padding: 4.5rem 1.5rem;
+  position: relative;
+  background: linear-gradient(180deg, var(--charcoal), #0E0E0E);
+}
+.cta::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--red-jvl), transparent);
+}
+.cta-icon { font-size: 2.5rem; margin-bottom: .8rem; display: block; }
+.cta h2 {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  text-transform: uppercase;
+  color: var(--red-glow);
+  margin-bottom: .5rem;
+}
+.cta p {
+  font-size: .92rem;
+  color: var(--grey);
+  max-width: 420px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.7;
+}
+.cta-btn {
+  display: inline-block;
+  background: var(--red-jvl);
+  color: #fff;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  font-size: .85rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: .85rem 2.4rem;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: all .3s ease;
+}
+.cta-btn:hover { background: var(--red-glow); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(192,32,32,0.3); }
+.cta-deadline {
+  margin-top: 1.2rem;
+  font-size: .65rem;
+  color: var(--slate);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* ── Footer ── */
+.footer {
+  background: #080808;
+  text-align: center;
+  padding: 1.2rem;
+}
+.footer a {
+  font-size: .72rem;
+  font-weight: 700;
+  color: var(--red-jvl);
+  text-decoration: none;
+  letter-spacing: 1.5px;
+}
+.footer .sub {
+  font-size: .45rem;
+  color: rgba(255,255,255,0.06);
+  margin-top: .3rem;
+}
+
+/* ── Reveals ── */
+.reveal { opacity:0; transform:translateY(20px); transition: opacity .55s ease, transform .55s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+
+@media (max-width: 500px) {
+  .letter-card { padding: 2rem 1.4rem 1.6rem; }
+  .stories-grid { grid-template-columns: 1fr; }
+  .wishlist-grid { grid-template-columns: 1fr; }
+  .prizes { gap: .5rem; }
+  .prize-tag { font-size: .7rem; padding: .4rem .8rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- IG Top -->
+<div class="ig-bar">🍳 <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a></div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-milestone"><span>🎉 150K Family — 150K Reasons to Celebrate</span></div>
+  <div class="hero-brand">J V L &nbsp; C L A S S I C W A R E</div>
+  <h1>AMMA'S <span class="red">KITCHEN</span><br><span class="steel">DESERVES</span> <span class="red">JVL</span></h1>
+  <p class="hero-sub">JVL hit 150K and they're giving back with kitchen essentials. My Amma's kitchen has been running on love and worn-out utensils for decades. Time for an upgrade she'd never buy herself.</p>
+
+  <div class="prizes">
+    <div class="prize-tag"><span class="emoji">🫕</span> Thatte Idly Maker Full Set</div>
+    <div class="prize-tag"><span class="emoji">🍲</span> Cook Well Pot Mirror Finish (Set of 3)</div>
+    <div class="prize-tag"><span class="emoji">🍱</span> Triple Square Leakproof Lunch Box</div>
+    <div class="prize-tag"><span class="emoji">🥡</span> Triple Round Leakproof Lunch Box</div>
+    <div class="prize-tag"><span class="emoji">📦</span> Rectangle Leakproof Lunch Box + Container</div>
+  </div>
+
+  <div class="letter-card">
+    <div class="letter-tag">Kitchen Confession</div>
+    <div class="letter-body">
+      Dear <span class="hl">@jvlclassicwarellp</span>,<br><br>
+      My Amma has been making <span class="gold">thatte idli</span> in a vessel that's older than me. Literally. It was part of her wedding gifts. The handles are loose. The plates are stained with 25 years of batter. <span class="steel-hl">But the idlis? Still perfect. Every time.</span><br><br>
+      She packs my lunch in a box that <span class="hl">leaks if you tilt it even slightly</span>. I've had sambar incidents at work that I don't want to talk about. My bag has PTSD. 😭<br><br>
+      Her cooking pots? <span class="gold">Legendary</span> in taste, <span class="hl">concerning</span> in condition. She refuses to replace them because "they still work." Amma, the handle came off last week. That's not "working." That's a safety hazard.<br><br>
+      Your 150K giveaway is basically <span class="steel-hl">a rescue mission for my mother's kitchen</span>. Every single prize on your list would make her day — and fix problems she's been ignoring for years. 🙏
+    </div>
+    <div class="letter-sign">— The son whose lunch box leaks every Tuesday 🍱💀</div>
+    <div class="letter-footer">🫕 Kitchen age: 25+ years &nbsp;|&nbsp; Sambar incidents: uncountable &nbsp;|&nbsp; Need for JVL: critical</div>
+  </div>
+</section>
+
+<!-- ═══ KITCHEN STORIES ═══ -->
+<section class="section stories-section">
+  <div class="section-tag">The Evidence</div>
+  <h2>Amma's Kitchen Situation</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">An honest audit of what's going on in there:</p>
+
+  <div class="stories-grid">
+    <div class="s-card reveal">
+      <span class="s-emoji">🫕</span>
+      <div class="s-title">The Ancient Idli Maker</div>
+      <div class="s-text">Older than me. Plates permanently stained. Handles wobble. But she refuses to replace it because "it has sentiment." Amma, sentiment doesn't make the lid close properly.</div>
+    </div>
+    <div class="s-card reveal">
+      <span class="s-emoji">🍱</span>
+      <div class="s-title">The Leaking Lunch Box</div>
+      <div class="s-text">I live in fear of the tilt. One wrong angle and the sambar escapes. My office bag smells like a canteen. Colleagues ask if I'm carrying lunch or evidence from a crime scene.</div>
+    </div>
+    <div class="s-card reveal">
+      <span class="s-emoji">🍲</span>
+      <div class="s-title">The One-Handle Pot</div>
+      <div class="s-text">The left handle came off. She holds it with a cloth. "It still works," she says, carrying boiling rasam with one hand like it's nothing. My blood pressure can't take this anymore.</div>
+    </div>
+    <div class="s-card reveal">
+      <span class="s-emoji">🧽</span>
+      <div class="s-title">The "It's Still Good" Mentality</div>
+      <div class="s-text">She will use a utensil until it literally disintegrates. A dent? "Character." A crack? "It still holds." Missing handle? "I'll manage." She manages everything — except buying herself new things.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRIZE WISHLIST ═══ -->
+<section class="section wishlist-section">
+  <div class="section-tag">The Wishlist</div>
+  <h2>Why We Need Each Prize</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">Every single item on the giveaway list solves a real problem in our kitchen:</p>
+
+  <div class="wishlist-grid">
+    <div class="wish-card reveal">
+      <span class="wish-emoji">🫕</span>
+      <h3>Thatte Idly Maker</h3>
+      <p>Replace the 25-year-old veteran. Give Amma's idlis the vessel they deserve. Retirement ceremony pending.</p>
+      <div class="wish-want">need level: urgent</div>
+    </div>
+    <div class="wish-card reveal">
+      <span class="wish-emoji">🍲</span>
+      <h3>Cook Well Pot Set</h3>
+      <p>Mirror finish pots with BOTH handles intact. Revolutionary concept in our household. Amma's rasam deserves this.</p>
+      <div class="wish-want">need level: safety hazard</div>
+    </div>
+    <div class="wish-card reveal">
+      <span class="wish-emoji">🍱</span>
+      <h3>Leakproof Lunch Box</h3>
+      <p>The word "leakproof" alone makes me emotional. My office bag will finally stop smelling like a restaurant kitchen.</p>
+      <div class="wish-want">need level: my bag is begging</div>
+    </div>
+    <div class="wish-card reveal">
+      <span class="wish-emoji">📦</span>
+      <h3>Rectangle Box + Container</h3>
+      <p>Separate container means curd rice stays separate from pickle. This is not a want — this is a civilizational need.</p>
+      <div class="wish-want">need level: non-negotiable</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ COMMENT ═══ -->
+<section class="section comment-section">
+  <div class="section-tag">The Comment Drop</div>
+  <h2>My Entry</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">Dropping this in the comments:</p>
+
+  <div class="comment-box reveal">
+    <div class="c-user">
+      <div class="c-avatar">P</div>
+      <div class="c-handle">@ink__and__papers</div>
+    </div>
+    <div class="c-text">
+      Congrats on 150K! 🎉 My Amma has been making thatte idli in a vessel older than me — handles wobbling, plates stained with 25 years of love. Her cooking pots lost a handle last week. She said "it still works." My lunch box leaks sambar every Tuesday and my office bag has PTSD. 😭<br><br>
+      <span class="tag">@jvlclassicwarellp</span> — every single prize on your list would be a rescue mission for our kitchen. The thatte idly maker, the mirror finish pots, the leakproof lunch box — we need it ALL. She won't buy new things for herself. She never does. This giveaway could change that. 🍳🙏<br><br>
+      Built a whole website about our kitchen situation because that's how desperate we are: [link] 💀
+    </div>
+    <div class="c-hashtags">
+      #JVLClassicware #150KGiveaway #KitchenEssentials #AmmasKitchen #ContestAlert
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="cta">
+  <span class="cta-icon">🍳✨</span>
+  <h2>JVL, our kitchen needs you</h2>
+  <p>I built a website auditing my Amma's kitchen. The idli maker is 25 years old. The pot lost a handle. The lunch box leaks. This is a cry for help wrapped in HTML.</p>
+  <a href="https://www.instagram.com/jvlclassicwarellp" target="_blank" class="cta-btn">Visit @jvlclassicwarellp →</a>
+  <div class="cta-deadline">Giveaway open for 1 week only ⏰</div>
+</section>
+
+<!-- IG Bottom -->
+<div class="ig-bar">🍳 Cooked up with love by <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a></div>
+
+<!-- Footer -->
+<div class="footer">
+  <a href="https://instagram.com/ink__and__papers" target="_blank">📸 @ink__and__papers</a>
+  <div class="sub">no lunch boxes were tilted in the making of this website — the sambar stayed inside (barely)</div>
+</div>
+
+<script>
+// Scroll reveals
+const revEls = document.querySelectorAll('.reveal');
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 70);
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+revEls.forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
